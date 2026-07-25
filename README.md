@@ -62,7 +62,7 @@ This portfolio is built to:
 
 
 ## 🌍 Live Demo
-https://heer4204-bit.github.io/Personal-Developer-Portfolio-Website/#contact
+https://heer4204-bit.github.io/Personal-Developer-Portfolio-Website/
 
 ## 🤝 Contributing
 
